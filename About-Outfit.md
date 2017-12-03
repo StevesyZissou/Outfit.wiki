@@ -2,7 +2,7 @@
 
 Deciding what to wear can be difficult, and we’ve all asked a friend “How do I look?”. People, especially young people, now send selfies with different outfits to their friends, asking what they think. Our app, Outfit, enables people to do this with large numbers of other people so that it is easy to gather feedback and decide what to wear. 
 
-##                       _Outfit is crowd-sourced A/B testing for personal fashion._ 
+###                      _Outfit is crowd-sourced A/B testing for personal fashion._ 
 
 ## Here’s a basic overview of how it works: 
 You can’t decide between outfit A and outfit B. 
